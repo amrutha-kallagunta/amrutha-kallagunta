@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Amrutha is here. I am interested in learning Power BI and continuously working on it. You can see all the related files in my Power BI repository.
+
 <!--
 **amrutha-kallagunta/amrutha-kallagunta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
