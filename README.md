@@ -1,18 +1,49 @@
-## Hi there 👋
+# 👩‍💻 Amrutha Kallagunta
 
-Amrutha is here. I am interested in learning Power BI and continuously working on it. You can see all the related files in my Power BI repository.
+**Data Analyst | Power BI | SQL | Excel | Python**
 
-<!--
-**amrutha-kallagunta/amrutha-kallagunta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 📌 Profile Summary
+Experienced in manual testing, user support, and ticket management using ServiceNow and Jira. Skilled in SQL, Excel, and Power BI for data analysis and visualization. Actively building projects to showcase analytical skills and dashboard design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 Own Projects
+
+### Netflix Movies & TV Shows Analysis (Power BI)
+- Designed and published an interactive dashboard analyzing Netflix content.
+- Connected and transformed raw dataset (movies & TV shows).
+- Built visuals: map of content distribution, Top 10 countries chart, KPIs.
+- Published to Power BI Service and enabled **Publish to Web** for public access.
+- [View Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNjNhNWRlNmYtNzRhNS00MzBmLTgyNWQtOTc0Y2ZhNGE1M2U5IiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9)
+
+---
+
+## 💼 Work Experience
+
+**Software Engineer | Tech Mahindra (Nestlé Project), Bangalore**  
+*Nov 2023 – Present*  
+- Supported Nestlé project by managing ServiceNow tickets and tracking repetitive issues in Jira.
+- Conducted manual and functional testing for packaging validation portal.
+- Created structured reports to improve workflow efficiency and reduce repetitive issues.
+
+**Associate Software Engineer | Tech Mahindra (Nestlé Project), Bangalore**  
+*Sep 2023 – Nov 2024*  
+- Supported functional testing and ticket management workflows.  
+- Focused on process accuracy and repetitive issue tracking to improve efficiency.
+  
+---
+
+## 🛠️ Skills
+- **Data Analysis Tools:** Power BI, Excel, SQL (MySQL)  
+- **Testing & Support:** ServiceNow, Jira, Manual Testing, Functional Testing  
+- **Programming:** Python  
+- **Visualization:** Dashboard design, charts, KPIs, maps
+  
+---
+
+## 📬 Contact
+- **Email:** amrutha.kallagunta1@gmail.com  
+- **LinkedIn:** [Amrutha Kallagunta](https://www.linkedin.com/in/amrutha-kallagunta/)  
+- **GitHub:** [amrutha-kallagunta](https://github.com/amrutha-kallagunta)  
