@@ -23,7 +23,21 @@ Experienced in manual testing, user support, and ticket management using Service
 - **KPIs:** Designed key performance indicators (KPIs) such as total titles, movies vs. TV shows count, and top 10 countries by content volume.  
 - **Choosing Visuals:** Selected maps, bar charts, and KPI cards to make insights clear and easy to understand.  
 - **Performance Optimization:** Managed large dataset efficiently to keep the dashboard responsive.  
-- **Storytelling:** Learned to present data as a narrative — showing global reach, genre popularity, and viewing trends.  
+- **Storytelling:** Learned to present data as a narrative — showing global reach, genre popularity, and viewing trends.
+
+### Executive Summary Dashboard – Customer & Revenue Insights (Power BI)  
+- Designed and published an interactive dashboard summarizing customer and revenue performance.
+- Connected and transformed raw dataset (customer transactions and CLV data).
+- Built visuals: revenue trend line chart, CLV band distribution pie chart, preferred purchase times donut chart, regional CLV bar chart, and KPI cards.
+- Published to Power BI Service and enabled Publish to Web for public access.
+- [View Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMDI4Njg3YzctN2FkMS00NzI4LTk0YTctZmYzMDBkODRkNTA5IiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9)
+#### Challenges & Learnings
+- **Dataset Size:** Worked with ~10K customer records, requiring aggregation and segmentation for CLV and churn analysis.
+- **Data Modeling:** Created DAX measures for KPIs such as Repeat Customers %, High Churn %, and Avg Purchase Frequency.
+- **KPI Design:** Implemented recruiter‑friendly KPI cards with clean formatting, accent colors, and professional layout.
+- **Choosing Visuals:** Selected line, pie, donut, and bar charts to highlight trends, distributions, and regional performance.
+- **Performance Optimization:** Managed calculations efficiently to keep dashboard responsive.
+- **Storytelling:** Added a “Key Insights & Actions” section to translate metrics into business strategy (retention vs churn, regional CLV performance, revenue growth).
 
 ---
 
